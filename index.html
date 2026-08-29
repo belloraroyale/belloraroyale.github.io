@@ -1446,7 +1446,8 @@ $(document).ready(function () {
     method: 'GET',
     dataType: 'json',
     success: function (data) {
-      PRODUCTS = data.products;
+      // Le JSON peut être soit un tableau direct, soit un objet { products: [...] }
+      PRODUCTS = Array.isArray(data) ? data : (Array.isArray(data && data.products) ? data.products : []);
       renderProducts();
       initFilters();
       initSearch();
