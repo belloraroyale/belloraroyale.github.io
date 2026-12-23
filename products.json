@@ -5102,5 +5102,819 @@
       "Vert militaire"
     ],
     "sizes": []
+  },
+  {
+    "id": 273,
+    "category": "vetements",
+    "name": "Peignoir de bain",
+    "image": "images/img_8041.jpeg",
+    "price": 15000,
+    "oldPrice": 18000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Peignoir élégant confectionné dans une matière douce et agréable au toucher, offrant confort et bien-être au quotidien. Sa coupe ample avec manches longues et ceinture ajustable assure une tenue confortable et raffinée. Doté de poches latérales pratiques, il est idéal pour les moments de détente, les soins de beauté et les instants cocooning à la maison.",
+    "colors": [
+      "#011d57",
+      "#ffc777"
+    ],
+    "colorNames": [
+      "Bleu",
+      "Marron"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 274,
+    "category": "vetements",
+    "name": "Peignoir de bain",
+    "image": "images/img_8043.jpeg",
+    "price": 15000,
+    "oldPrice": 18000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Peignoir élégant confectionné dans une matière douce et agréable au toucher, offrant confort et bien-être au quotidien. Sa coupe ample avec manches longues et ceinture ajustable assure une tenue confortable et raffinée. Doté de poches latérales pratiques, il est idéal pour les moments de détente, les soins de beauté et les instants cocooning à la maison.",
+    "colors": [
+      "#00a1d8",
+      "#fefcdd"
+    ],
+    "colorNames": [
+      "Bleu pastel",
+      "Ivoire"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 275,
+    "category": "vetements",
+    "name": "Peignoir de bain",
+    "image": "images/img_8047.jpeg",
+    "price": 15000,
+    "oldPrice": 18000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Peignoir élégant confectionné dans une matière douce et agréable au toucher, offrant confort et bien-être au quotidien. Sa coupe ample avec manches longues et ceinture ajustable assure une tenue confortable et raffinée. Doté de poches latérales pratiques, il est idéal pour les moments de détente, les soins de beauté et les instants cocooning à la maison.",
+    "colors": [
+      "#5c5c5c"
+    ],
+    "colorNames": [
+      "Gris"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 276,
+    "category": "vetements",
+    "name": "Peignoir de bain",
+    "image": "images/img_8038.jpeg",
+    "price": 15000,
+    "oldPrice": 18000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Peignoir élégant confectionné dans une matière douce et agréable au toucher, offrant confort et bien-être au quotidien. Sa coupe ample avec manches longues et ceinture ajustable assure une tenue confortable et raffinée. Doté de poches latérales pratiques, il est idéal pour les moments de détente, les soins de beauté et les instants cocooning à la maison.",
+    "colors": [
+      "#ff6a00",
+      "#d4af37",
+      "#61187c",
+      "#e22400"
+    ],
+    "colorNames": [
+      "Orange",
+      "Jaune",
+      "Violet",
+      "Rouge"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 277,
+    "category": "vetements",
+    "name": "Peignoir de bain",
+    "image": "images/img_8042.jpeg",
+    "price": 15000,
+    "oldPrice": 18000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Peignoir élégant confectionné dans une matière douce et agréable au toucher, offrant confort et bien-être au quotidien. Sa coupe ample avec manches longues et ceinture ajustable assure une tenue confortable et raffinée. Doté de poches latérales pratiques, il est idéal pour les moments de détente, les soins de beauté et les instants cocooning à la maison.",
+    "colors": [
+      "#f9d3e0"
+    ],
+    "colorNames": [
+      "Rose"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 278,
+    "category": "vetements",
+    "name": "Peignoir de bain",
+    "image": "images/img_8040.jpeg",
+    "price": 15000,
+    "oldPrice": 18000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Peignoir élégant confectionné dans une matière douce et agréable au toucher, offrant confort et bien-être au quotidien. Sa coupe ample avec manches longues et ceinture ajustable assure une tenue confortable et raffinée. Doté de poches latérales pratiques, il est idéal pour les moments de détente, les soins de beauté et les instants cocooning à la maison.",
+    "colors": [
+      "#01c7fc"
+    ],
+    "colorNames": [
+      "Bleu turquoise"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 279,
+    "category": "vetements",
+    "name": "Peignoir de bain",
+    "image": "images/img_8066.jpeg",
+    "price": 15000,
+    "oldPrice": 18000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Peignoir élégant confectionné dans une matière douce et agréable au toucher, offrant confort et bien-être au quotidien. Sa coupe ample avec manches longues et ceinture ajustable assure une tenue confortable et raffinée. Doté de poches latérales pratiques, il est idéal pour les moments de détente, les soins de beauté et les instants cocooning à la maison.",
+    "colors": [
+      "#ffffff"
+    ],
+    "colorNames": [
+      "Blanc"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 280,
+    "category": "vetements",
+    "name": "Peignoir pour enfants",
+    "image": "images/img_8056.jpeg",
+    "price": 12000,
+    "oldPrice": 15000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Peignoir pour enfant conçu dans une matière douce, moelleuse et agréable au toucher. Sa coupe confortable, ses manches longues et sa ceinture ajustable offrent une liberté de mouvement et un confort optimal. Idéal après le bain, à la sortie de la douche ou pour les moments de détente à la maison.",
+    "colors": [
+      "#3a87fe",
+      "#f9d3e0",
+      "#ee719e"
+    ],
+    "colorNames": [
+      "Bleu",
+      "Rose",
+      "Rose framboise"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 281,
+    "category": "vetements",
+    "name": "Peignoir pour enfants",
+    "image": "images/img_8052.jpeg",
+    "price": 12000,
+    "oldPrice": 15000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Peignoir pour enfant conçu dans une matière douce, moelleuse et agréable au toucher. Sa coupe confortable, ses manches longues et sa ceinture ajustable offrent une liberté de mouvement et un confort optimal. Idéal après le bain, à la sortie de la douche ou pour les moments de détente à la maison.",
+    "colors": [
+      "#0042a9",
+      "#01c7fc"
+    ],
+    "colorNames": [
+      "Bleu",
+      "Bleu turquoise"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 282,
+    "category": "vetements",
+    "name": "Peignoir pour enfants",
+    "image": "images/img_8055.jpeg",
+    "price": 12000,
+    "oldPrice": 15000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Peignoir pour enfant conçu dans une matière douce, moelleuse et agréable au toucher. Sa coupe confortable, ses manches longues et sa ceinture ajustable offrent une liberté de mouvement et un confort optimal. Idéal après le bain, à la sortie de la douche ou pour les moments de détente à la maison.",
+    "colors": [
+      "#474747",
+      "#76bb40",
+      "#61187c"
+    ],
+    "colorNames": [
+      "Gris",
+      "Vert",
+      "Violet"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 283,
+    "category": "vetements",
+    "name": "Serviette de Bain Luxe Épaisse",
+    "image": "images/img_8078.jpeg",
+    "price": 10000,
+    "oldPrice": 12000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Serviette composée de 100 % coton doux et absorbant, avec une coupe rectangulaire, une finition soignée et des bordures renforcées. Épaisse, moelleuse, très absorbante, douce au toucher, résistante et confortable, elle est idéale pour un usage quotidien avec une finition élégante et luxueuse.",
+    "colors": [
+      "#4e7a27",
+      "#e22400",
+      "#0056d6",
+      "#011d57",
+      "#ffffff"
+    ],
+    "colorNames": [
+      "Verte",
+      "Rouge",
+      "Bleue",
+      "Bleue de nuit",
+      "Blanche"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 284,
+    "category": "vetements",
+    "name": "Serviette de Bain Luxe Épaisse",
+    "image": "images/img_8074.jpeg",
+    "price": 10000,
+    "oldPrice": 12000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Serviette composée de 100 % coton doux et absorbant, avec une coupe rectangulaire, une finition soignée et des bordures renforcées. Épaisse, moelleuse, très absorbante, douce au toucher, résistante et confortable, elle est idéale pour un usage quotidien avec une finition élégante et luxueuse.",
+    "colors": [
+      "#ff8648"
+    ],
+    "colorNames": [
+      "Orange"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 285,
+    "category": "vetements",
+    "name": "Serviette de Bain Luxe Épaisse",
+    "image": "images/img_8076.jpeg",
+    "price": 10000,
+    "oldPrice": 12000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Serviette composée de 100 % coton doux et absorbant, avec une coupe rectangulaire, une finition soignée et des bordures renforcées. Épaisse, moelleuse, très absorbante, douce au toucher, résistante et confortable, elle est idéale pour un usage quotidien avec une finition élégante et luxueuse.",
+    "colors": [
+      "#fdc700"
+    ],
+    "colorNames": [
+      "Jaune"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 286,
+    "category": "vetements",
+    "name": "Polo classique élégant.",
+    "image": "images/img_8070.jpeg",
+    "price": 18000,
+    "oldPrice": 19000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Confectionné dans un tissu doux, respirant et confortable, ce polo présente une coupe droite avec un col classique à rabat et une fermeture à boutons. Ses finitions soignées et son style intemporel en font une pièce idéale pour un look décontracté et élégant.",
+    "colors": [
+      "#b51a00",
+      "#011d57",
+      "#52d6fc",
+      "#d4af37",
+      "#000000",
+      "#ffe2d6",
+      "#263e0f",
+      "#ffffff"
+    ],
+    "colorNames": [
+      "Rouge",
+      "Bleu de nuit",
+      "Bleu turquoise",
+      "Jaune",
+      "Noir",
+      "Rose",
+      "Vert militaire",
+      "Blanc"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 287,
+    "category": "vetements",
+    "name": "Polo classique élégant.",
+    "image": "images/img_8099.jpeg",
+    "price": 18000,
+    "oldPrice": 19000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Confectionné dans un tissu doux, respirant et confortable, ce polo présente une coupe droite avec un col classique à rabat et une fermeture à boutons. Ses finitions soignées et son style intemporel en font une pièce idéale pour un look décontracté et élégant.",
+    "colors": [
+      "#ffffff",
+      "#000000",
+      "#0042a9",
+      "#38571a"
+    ],
+    "colorNames": [
+      "Blanc",
+      "Noir",
+      "Bleu",
+      "Vert"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 288,
+    "category": "vetements",
+    "name": "Polo classique élégant.",
+    "image": "images/img_8098.jpeg",
+    "price": 18000,
+    "oldPrice": 19000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Confectionné dans un tissu doux, respirant et confortable, ce polo présente une coupe droite avec un col classique à rabat et une fermeture à boutons. Ses finitions soignées et son style intemporel en font une pièce idéale pour un look décontracté et élégant.",
+    "colors": [
+      "#1a1a1a",
+      "#ffffff",
+      "#38571a",
+      "#b51a00"
+    ],
+    "colorNames": [
+      "Noir",
+      "Blanc",
+      "Vert",
+      "Rouge"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 289,
+    "category": "vetements",
+    "name": "Polo classique élégant.",
+    "image": "images/img_8094.jpeg",
+    "price": 18000,
+    "oldPrice": 19000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Confectionné dans un tissu doux, respirant et confortable, ce polo présente une coupe droite avec un col classique à rabat et une fermeture à boutons. Ses finitions soignées et son style intemporel en font une pièce idéale pour un look décontracté et élégant.",
+    "colors": [
+      "#011d57",
+      "#ffffff",
+      "#831100",
+      "#38571a"
+    ],
+    "colorNames": [
+      "Bleu de nuit",
+      "Blanc",
+      "Rouge",
+      "Vert"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 290,
+    "category": "vetements",
+    "name": "Polo classique élégant.",
+    "image": "images/img_8096.jpeg",
+    "price": 18000,
+    "oldPrice": 19000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Confectionné dans un tissu doux, respirant et confortable, ce polo présente une coupe droite avec un col classique à rabat et une fermeture à boutons. Ses finitions soignées et son style intemporel en font une pièce idéale pour un look décontracté et élégant.",
+    "colors": [
+      "#563d00",
+      "#000000",
+      "#ffffff",
+      "#4e7a27"
+    ],
+    "colorNames": [
+      "Marron",
+      "Noir",
+      "Blanc",
+      "Vert"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 291,
+    "category": "vetements",
+    "name": "Polo classique élégant.",
+    "image": "images/img_8079.jpeg",
+    "price": 18000,
+    "oldPrice": 19000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Confectionné dans un tissu doux, respirant et confortable, ce polo présente une coupe droite avec un col classique à rabat et une fermeture à boutons. Ses finitions soignées et son style intemporel en font une pièce idéale pour un look décontracté et élégant.",
+    "colors": [
+      "#ee719e",
+      "#11053b",
+      "#831100",
+      "#ffffff",
+      "#000000"
+    ],
+    "colorNames": [
+      "Rose",
+      "Bleu de nuit",
+      "Rouge",
+      "Blanc",
+      "Noir"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 292,
+    "category": "vetements",
+    "name": "Polo classique élégant.",
+    "image": "images/img_8072.jpeg",
+    "price": 18000,
+    "oldPrice": 19000,
+    "isNew": true,
+    "isPromo": false,
+    "description": "Confectionné dans un tissu doux, respirant et confortable, ce polo présente une coupe droite avec un col classique à rabat et une fermeture à boutons. Ses finitions soignées et son style intemporel en font une pièce idéale pour un look décontracté et élégant.",
+    "colors": [
+      "#ffffff",
+      "#831100",
+      "#000000"
+    ],
+    "colorNames": [
+      "Blanc",
+      "Rouge",
+      "Noir"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 293,
+    "category": "vetements",
+    "name": "Ensemble tailleur femme – Blazer et pantalon palazzo.",
+    "image": "images/img_8102.jpeg",
+    "price": 60000,
+    "oldPrice": 80000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, cet ensemble comprend un blazer élégant à manches longues et un pantalon palazzo à jambes larges et fluides. Sa coupe longue et structurée apporte une allure chic et sophistiquée. Tissu confortable, finitions soignées et style intemporel, idéal pour une tenue professionnelle ou une occasion élégante.",
+    "colors": [
+      "#da5100",
+      "#01c7fc"
+    ],
+    "colorNames": [
+      "Orange",
+      "Bleu ciel"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 294,
+    "category": "vetements",
+    "name": "Ensemble tailleur femme – Blazer et pantalon palazzo.",
+    "image": "images/img_8109.jpeg",
+    "price": 60000,
+    "oldPrice": 80000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, cet ensemble comprend un blazer élégant à manches longues et un pantalon palazzo à jambes larges et fluides. Sa coupe longue et structurée apporte une allure chic et sophistiquée. Tissu confortable, finitions soignées et style intemporel, idéal pour une tenue professionnelle ou une occasion élégante.",
+    "colors": [
+      "#0056d6",
+      "#ffffff",
+      "#b51a00"
+    ],
+    "colorNames": [
+      "Bleu",
+      "Blanc",
+      "Rouge"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 295,
+    "category": "vetements",
+    "name": "Ensemble tailleur femme – Blazer et pantalon palazzo.",
+    "image": "images/img_8106.jpeg",
+    "price": 60000,
+    "oldPrice": 80000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, cet ensemble comprend un blazer élégant à manches longues et un pantalon palazzo à jambes larges et fluides. Sa coupe longue et structurée apporte une allure chic et sophistiquée. Tissu confortable, finitions soignées et style intemporel, idéal pour une tenue professionnelle ou une occasion élégante.",
+    "colors": [
+      "#ad3e00"
+    ],
+    "colorNames": [
+      "Orange"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 296,
+    "category": "vetements",
+    "name": "Ensemble tailleur femme – Blazer et pantalon palazzo.",
+    "image": "images/img_8127.jpeg",
+    "price": 60000,
+    "oldPrice": 80000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, cet ensemble comprend un blazer élégant à manches longues et un pantalon palazzo à jambes larges et fluides. Sa coupe longue et structurée apporte une allure chic et sophistiquée. Tissu confortable, finitions soignées et style intemporel, idéal pour une tenue professionnelle ou une occasion élégante.",
+    "colors": [
+      "#f9d3e0"
+    ],
+    "colorNames": [
+      "Rose"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 297,
+    "category": "vetements",
+    "name": "Ensemble tailleur femme – Blazer et pantalon palazzo.",
+    "image": "images/img_8132.jpeg",
+    "price": 60000,
+    "oldPrice": 80000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, cet ensemble comprend un blazer élégant à manches longues et un pantalon palazzo à jambes larges et fluides. Sa coupe longue et structurée apporte une allure chic et sophistiquée. Tissu confortable, finitions soignées et style intemporel, idéal pour une tenue professionnelle ou une occasion élégante.",
+    "colors": [
+      "#b51a00"
+    ],
+    "colorNames": [
+      "Rouge"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 298,
+    "category": "vetements",
+    "name": "Ensemble tailleur femme – Blazer et pantalon palazzo.",
+    "image": "images/img_8125.jpeg",
+    "price": 60000,
+    "oldPrice": 80000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, cet ensemble comprend un blazer élégant à manches longues et un pantalon palazzo à jambes larges et fluides. Sa coupe longue et structurée apporte une allure chic et sophistiquée. Tissu confortable, finitions soignées et style intemporel, idéal pour une tenue professionnelle ou une occasion élégante.",
+    "colors": [
+      "#f7fadb"
+    ],
+    "colorNames": [
+      "Blanc"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 299,
+    "category": "vetements",
+    "name": "Ensemble tailleur femme – Blazer et pantalon palazzo.",
+    "image": "images/img_8136.jpeg",
+    "price": 60000,
+    "oldPrice": 80000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, cet ensemble comprend un blazer élégant à manches longues et un pantalon palazzo à jambes larges et fluides. Sa coupe longue et structurée apporte une allure chic et sophistiquée. Tissu confortable, finitions soignées et style intemporel, idéal pour une tenue professionnelle ou une occasion élégante.",
+    "colors": [
+      "#e63b7a"
+    ],
+    "colorNames": [
+      "Rose"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 300,
+    "category": "vetements",
+    "name": "Ensemble tailleur femme – Blazer et pantalon palazzo.",
+    "image": "images/img_8135.jpeg",
+    "price": 60000,
+    "oldPrice": 80000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, cet ensemble comprend un blazer élégant à manches longues et un pantalon palazzo à jambes larges et fluides. Sa coupe longue et structurée apporte une allure chic et sophistiquée. Tissu confortable, finitions soignées et style intemporel, idéal pour une tenue professionnelle ou une occasion élégante.",
+    "colors": [
+      "#b1dd8b"
+    ],
+    "colorNames": [
+      "Vert citron"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 301,
+    "category": "vetements",
+    "name": "Ensemble tailleur femme – Blazer et pantalon palazzo.",
+    "image": "images/img_8131.jpeg",
+    "price": 60000,
+    "oldPrice": 80000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, cet ensemble comprend un blazer élégant à manches longues et un pantalon palazzo à jambes larges et fluides. Sa coupe longue et structurée apporte une allure chic et sophistiquée. Tissu confortable, finitions soignées et style intemporel, idéal pour une tenue professionnelle ou une occasion élégante.",
+    "colors": [
+      "#791a3d"
+    ],
+    "colorNames": [
+      "Rouge bordeaux"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 302,
+    "category": "vetements",
+    "name": "Ensemble tailleur femme – Blazer et pantalon palazzo.",
+    "image": "images/img_8128.jpeg",
+    "price": 60000,
+    "oldPrice": 80000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, cet ensemble comprend un blazer élégant à manches longues et un pantalon palazzo à jambes larges et fluides. Sa coupe longue et structurée apporte une allure chic et sophistiquée. Tissu confortable, finitions soignées et style intemporel, idéal pour une tenue professionnelle ou une occasion élégante.",
+    "colors": [
+      "#fdc700",
+      "#ffe2d6",
+      "#fefcdd",
+      "#5c5c5c"
+    ],
+    "colorNames": [
+      "Jaune",
+      "Rose poudré",
+      "Beige",
+      "Gris"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 303,
+    "category": "vetements",
+    "name": "Ensemble tailleur femme – Blazer et pantalon palazzo.",
+    "image": "images/img_8112.jpeg",
+    "price": 60000,
+    "oldPrice": 80000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, cet ensemble comprend un blazer élégant à manches longues et un pantalon palazzo à jambes larges et fluides. Sa coupe longue et structurée apporte une allure chic et sophistiquée. Tissu confortable, finitions soignées et style intemporel, idéal pour une tenue professionnelle ou une occasion élégante.",
+    "colors": [
+      "#785800"
+    ],
+    "colorNames": [
+      "Marron"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 304,
+    "category": "vetements",
+    "name": "Ensemble tailleur femme – Blazer et pantalon palazzo.",
+    "image": "images/img_8118.jpeg",
+    "price": 60000,
+    "oldPrice": 80000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, cet ensemble comprend un blazer élégant à manches longues et un pantalon palazzo à jambes larges et fluides. Sa coupe longue et structurée apporte une allure chic et sophistiquée. Tissu confortable, finitions soignées et style intemporel, idéal pour une tenue professionnelle ou une occasion élégante.",
+    "colors": [
+      "#ff8648"
+    ],
+    "colorNames": [
+      "Orange et noir"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 305,
+    "category": "vetements",
+    "name": "Ensemble tailleur femme – Blazer et pantalon palazzo.",
+    "image": "images/img_8119.jpeg",
+    "price": 60000,
+    "oldPrice": 80000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, cet ensemble comprend un blazer élégant à manches longues et un pantalon palazzo à jambes larges et fluides. Sa coupe longue et structurée apporte une allure chic et sophistiquée. Tissu confortable, finitions soignées et style intemporel, idéal pour une tenue professionnelle ou une occasion élégante.",
+    "colors": [
+      "#99244f"
+    ],
+    "colorNames": [
+      "Rose foncé"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 306,
+    "category": "vetements",
+    "name": "Ensemble blazer et short femme élégant.",
+    "image": "images/img_8140.jpeg",
+    "price": 30000,
+    "oldPrice": 35000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu léger, doux et confortable, cet ensemble se compose d'un blazer à manches longues et d'un short assorti à taille haute. Sa coupe élégante et moderne, ses finitions soignées et sa matière agréable offrent un style chic et raffiné, idéal pour les sorties et les occasions spéciales.",
+    "colors": [
+      "#ffecd4"
+    ],
+    "colorNames": [
+      "Beige kaki"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 307,
+    "category": "vetements",
+    "name": "Ensemble blazer et short femme élégant.",
+    "image": "images/img_8139.jpeg",
+    "price": 30000,
+    "oldPrice": 35000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu léger, doux et confortable, cet ensemble se compose d'un blazer à manches longues et d'un short assorti à taille haute. Sa coupe élégante et moderne, ses finitions soignées et sa matière agréable offrent un style chic et raffiné, idéal pour les sorties et les occasions spéciales.",
+    "colors": [
+      "#e63b7a"
+    ],
+    "colorNames": [
+      "Rose"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 308,
+    "category": "vetements",
+    "name": "Ensemble blazer et short femme élégant.",
+    "image": "images/img_8138.jpeg",
+    "price": 30000,
+    "oldPrice": 35000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu léger, doux et confortable, cet ensemble se compose d'un blazer à manches longues et d'un short assorti à taille haute. Sa coupe élégante et moderne, ses finitions soignées et sa matière agréable offrent un style chic et raffiné, idéal pour les sorties et les occasions spéciales.",
+    "colors": [
+      "#ffffff"
+    ],
+    "colorNames": [
+      "Blanc"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 309,
+    "category": "vetements",
+    "name": "Blazer élégant femme.",
+    "image": "images/img_8133.jpeg",
+    "price": 20000,
+    "oldPrice": 25000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, doux et agréable à porter, ce blazer présente une coupe structurée et élégante, avec des manches longues, un col à revers et une fermeture à boutons. Ses finitions soignées et sa silhouette raffinée apportent une touche chic et sophistiquée à toutes vos tenues.",
+    "colors": [
+      "#ffffff"
+    ],
+    "colorNames": [
+      "Blanc"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 310,
+    "category": "vetements",
+    "name": "Blazer élégant femme.",
+    "image": "images/img_8121.jpeg",
+    "price": 20000,
+    "oldPrice": 25000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, doux et agréable à porter, ce blazer présente une coupe structurée et élégante, avec des manches longues, un col à revers et une fermeture à boutons. Ses finitions soignées et sa silhouette raffinée apportent une touche chic et sophistiquée à toutes vos tenues.",
+    "colors": [
+      "#b1dd8b",
+      "#ffab01",
+      "#b51a00"
+    ],
+    "colorNames": [
+      "Vert citron",
+      "Orange",
+      "Rouge"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 311,
+    "category": "vetements",
+    "name": "Blazer élégant femme.",
+    "image": "images/img_8123.jpeg",
+    "price": 20000,
+    "oldPrice": 25000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, doux et agréable à porter, ce blazer présente une coupe structurée et élégante, avec des manches longues, un col à revers et une fermeture à boutons. Ses finitions soignées et sa silhouette raffinée apportent une touche chic et sophistiquée à toutes vos tenues.",
+    "colors": [
+      "#f4a4c0"
+    ],
+    "colorNames": [
+      "Rose"
+    ],
+    "sizes": []
+  },
+  {
+    "id": 312,
+    "category": "vetements",
+    "name": "Blazer élégant femme.",
+    "image": "images/img_8124.jpeg",
+    "price": 20000,
+    "oldPrice": 25000,
+    "isNew": false,
+    "isPromo": true,
+    "description": "Confectionné dans un tissu de qualité, doux et agréable à porter, ce blazer présente une coupe structurée et élégante, avec des manches longues, un col à revers et une fermeture à boutons. Ses finitions soignées et sa silhouette raffinée apportent une touche chic et sophistiquée à toutes vos tenues.",
+    "colors": [
+      "#b1dd8b"
+    ],
+    "colorNames": [
+      "Vert citron"
+    ],
+    "sizes": []
   }
 ]
