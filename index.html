@@ -1081,6 +1081,7 @@ input, textarea, button { font-family: var(--font-body); }
 
 </style>
 <link rel="stylesheet" href="noel.css">
+<link rel="stylesheet" href="modal.css">
 </head>
 <body>
 
@@ -1645,7 +1646,7 @@ function buildModalHTML(p) {
   return `
     <div class="modal-grid">
       <div class="modal-images">
-        <img src="${p.image}" alt="${p.name}" style="width:100%;height:100%;object-fit:cover;">
+        <img src="${p.image}" alt="${p.name}">
         ${discount ? `<div style="position:absolute;top:16px;left:16px;background:#c0392b;color:#fff;padding:6px 14px;font-size:0.72rem;font-weight:700;letter-spacing:0.1em;">−${discount}%</div>` : ''}
       </div>
       <div class="modal-details">
